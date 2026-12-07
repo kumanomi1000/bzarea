@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>261</width>
-    <height>402</height>
+    <height>442</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -18,7 +18,7 @@
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>150</y>
+      <y>190</y>
       <width>241</width>
       <height>241</height>
      </rect>
@@ -48,7 +48,7 @@
       <x>10</x>
       <y>10</y>
       <width>241</width>
-      <height>80</height>
+      <height>111</height>
      </rect>
     </property>
     <property name="title">
@@ -58,7 +58,7 @@
      <property name="geometry">
       <rect>
        <x>20</x>
-       <y>20</y>
+       <y>50</y>
        <width>61</width>
        <height>22</height>
       </rect>
@@ -71,7 +71,7 @@
      <property name="geometry">
       <rect>
        <x>100</x>
-       <y>20</y>
+       <y>50</y>
        <width>81</width>
        <height>22</height>
       </rect>
@@ -93,7 +93,7 @@
      <property name="geometry">
       <rect>
        <x>20</x>
-       <y>50</y>
+       <y>80</y>
        <width>41</width>
        <height>22</height>
       </rect>
@@ -106,7 +106,7 @@
      <property name="geometry">
       <rect>
        <x>100</x>
-       <y>50</y>
+       <y>80</y>
        <width>81</width>
        <height>22</height>
       </rect>
@@ -118,12 +118,25 @@
       <bool>true</bool>
      </property>
     </widget>
+    <widget class="QCheckBox" name="checkBox">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>23</y>
+       <width>75</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>表示</string>
+     </property>
+    </widget>
    </widget>
    <widget class="QGroupBox" name="groupBox_2">
     <property name="geometry">
      <rect>
       <x>10</x>
-      <y>90</y>
+      <y>130</y>
       <width>241</width>
       <height>51</height>
      </rect>

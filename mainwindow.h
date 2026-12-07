@@ -39,14 +39,19 @@ private slots:
 	void mouseMove(QGraphicsSceneMouseEvent *mouseEvent);
 	void mousePress(QGraphicsSceneMouseEvent *mouseEvent);
     void on_spinBox_valueChanged(int arg1);
+    void on_checkBox_toggled(bool checked);
 
 private:
 	Scene scene;
-    QGraphicsPathItem *ci;
-    QList<QPointF> cp;
-    int scp;
-    void curveDisp(bool bInit);
-    void calcDisp();
+    QGraphicsPathItem *picp;    // 制御点のパス図形アイテム
+    QGraphicsPathItem *pibz;    // ベジェ曲線のパス図形アイテム
+    QGraphicsPathItem *piab;    // 近似折線のパス図形アイテム
+    QList<QPointF> cp;          // 制御点
+    QPolygonF aprxbz;           // 近似折線
+    int scp;                    // 選択中の制御点 (-1だと選択なし)
+    void curveDisp(bool bInit); // ベジェ曲線を表示する
+    void polyDisp(bool bInit);  // 近似折線を表示する
+    void calcDisp();            // 面積を計算して表示する
 
 private:
 	Ui::MainWindow *ui;
